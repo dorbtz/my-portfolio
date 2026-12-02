@@ -44,3 +44,6 @@ out/
 # Test coverage (vitest --coverage output, if ever enabled)
 coverage/
 .nyc_output/
+
+# CV files are private: never commit them into public/ (anything there is downloadable).
+public/cv/
